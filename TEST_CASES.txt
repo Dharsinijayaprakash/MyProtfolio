@@ -1,0 +1,228 @@
+PORTFOLIO WEBSITE TEST CASES
+
+Scope
+- Manual test cases for the portfolio website.
+
+Test Environment
+- OS: Windows 10/11
+- Browsers: Chrome, Edge, Firefox (latest)
+- Screen sizes: 1920x1080, 768x1024, 375x812
+
+Preconditions
+1. Project is available locally.
+2. Open index.html directly or via local server.
+3. Internet is available for external links and fonts.
+
+Test Cases
+
+TC-001 | Home page loads successfully
+Steps:
+1. Open index.html in browser.
+Expected:
+- Page renders without broken layout or missing major sections.
+Priority: High
+
+TC-002 | Navbar displays all sections
+Steps:
+1. Observe top navigation bar.
+Expected:
+- Navbar contains About, Education, Skills, Achievement, Work, Contact.
+Priority: High
+
+TC-003 | Smooth scroll to About
+Steps:
+1. Click About in navbar.
+Expected:
+- Page scrolls smoothly to About section.
+Priority: High
+
+TC-004 | Smooth scroll to Education
+Steps:
+1. Click Education in navbar.
+Expected:
+- Page scrolls smoothly to Education section.
+Priority: High
+
+TC-005 | Smooth scroll to Skills
+Steps:
+1. Click Skills in navbar.
+Expected:
+- Page scrolls smoothly to Skills section.
+Priority: High
+
+TC-006 | Smooth scroll to Achievement
+Steps:
+1. Click Achievement in navbar.
+Expected:
+- Page scrolls smoothly to Achievement section.
+Priority: High
+
+TC-007 | Smooth scroll to Work
+Steps:
+1. Click Work in navbar.
+Expected:
+- Page scrolls smoothly to Work section.
+Priority: High
+
+TC-008 | Smooth scroll to Contact
+Steps:
+1. Click Contact in navbar.
+Expected:
+- Page scrolls smoothly to Contact section.
+Priority: High
+
+TC-009 | Hero CTA behavior
+Steps:
+1. Click View Work in hero.
+Expected:
+- Page scrolls to Work section.
+Priority: High
+
+TC-010 | About content visibility
+Steps:
+1. Open About section.
+Expected:
+- About text is visible, readable, and formatted correctly.
+Priority: High
+
+TC-011 | Education content visibility
+Steps:
+1. Open Education section.
+Expected:
+- Three education entries are visible and aligned.
+Priority: High
+
+TC-012 | Skills content blocks
+Steps:
+1. Open Skills section.
+Expected:
+- All skill categories are visible and readable.
+Priority: High
+
+TC-013 | Achievement timeline rendering
+Steps:
+1. Open Achievement section.
+Expected:
+- Timeline, badges, and cards render properly.
+Priority: High
+
+TC-014 | Achievement hover effects
+Steps:
+1. Hover achievement cards and badges.
+Expected:
+- Hover animations appear smoothly.
+Priority: Medium
+
+TC-015 | Work cards rendering
+Steps:
+1. Open Work section.
+Expected:
+- Project cards show title, description, tags, and icon.
+Priority: High
+
+TC-016 | Work card interactions
+Steps:
+1. Hover on each project card.
+Expected:
+- Lift, glow, and arrow motion effects are visible.
+Priority: Medium
+
+TC-017 | Contact Email link
+Steps:
+1. Click Email in Contact section.
+Expected:
+- Email compose page opens in new tab/window.
+Priority: High
+
+TC-018 | Contact LinkedIn link
+Steps:
+1. Click LinkedIn.
+Expected:
+- LinkedIn profile opens in new tab/window.
+Priority: High
+
+TC-019 | Contact GitHub link
+Steps:
+1. Click GitHub.
+Expected:
+- GitHub profile opens in new tab/window.
+Priority: High
+
+TC-020 | Desktop responsiveness
+Steps:
+1. Set viewport to 1920x1080.
+Expected:
+- Layout spacing and alignment are correct.
+Priority: High
+
+TC-021 | Tablet responsiveness
+Steps:
+1. Set viewport to 768x1024.
+Expected:
+- Elements adjust and no overlap occurs.
+Priority: High
+
+TC-022 | Mobile responsiveness
+Steps:
+1. Set viewport to 375x812.
+Expected:
+- Text remains readable and sections are usable.
+Priority: High
+
+TC-023 | Typography contrast
+Steps:
+1. Review text in all sections.
+Expected:
+- Contrast is readable on all backgrounds.
+Priority: High
+
+TC-024 | Color theme consistency
+Steps:
+1. Review all UI components.
+Expected:
+- Updated color palette is consistent site-wide.
+Priority: Medium
+
+TC-025 | No horizontal scroll
+Steps:
+1. Resize browser across widths.
+Expected:
+- No unintended horizontal scrollbar appears.
+Priority: High
+
+TC-026 | Browser compatibility - Chrome
+Steps:
+1. Run TC-001 to TC-025 in Chrome.
+Expected:
+- Critical scenarios pass.
+Priority: High
+
+TC-027 | Browser compatibility - Edge
+Steps:
+1. Run TC-001 to TC-025 in Edge.
+Expected:
+- Critical scenarios pass.
+Priority: High
+
+TC-028 | Browser compatibility - Firefox
+Steps:
+1. Run TC-001 to TC-025 in Firefox.
+Expected:
+- Critical scenarios pass.
+Priority: High
+
+Defect Template
+- Defect ID:
+- Related TC ID:
+- Title:
+- Steps to Reproduce:
+- Actual Result:
+- Expected Result:
+- Browser/Device:
+- Severity: Critical / High / Medium / Low
+- Status: Open / In Progress / Fixed / Retest / Closed
+
+Exit Criteria
+1. All High priority test cases pass.
+2. No Critical or High defects remain open.
+3. Navigation, section rendering, and contact links are stable across target browsers.
